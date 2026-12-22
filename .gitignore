@@ -1,3 +1,6 @@
+# LaTeX source written by paper/build.sh
+/paper/arxiv
+
 # Raw simulation output and downloaded upstream repositories
 /outputs
 /external

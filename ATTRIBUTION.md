@@ -43,7 +43,7 @@ This project was carried out with extensive use of Claude, an AI system by Anthr
 - **Design:** drafted the hypotheses, controls, thresholds and decision rules. Many modelling choices are Claude's, such as the turnover rate and the number of training days in Study 3.
 - **Code:** wrote all code in this repository, including the Python ports of the published models. The upstream code it builds on is credited above.
 - **Runs and analysis:** ran all simulations, did the statistics, the robustness tests and the exploratory checks, and drew the figures.
-- **Writing:** wrote the documents, the README and this page.
+- **Writing:** drafted the paper, and wrote the documents, the README and this page.
 - **Review:** prepared this archive and checked code, numbers and sources. This is not an independent check, because the same AI system wrote the work.
 
 **What the project lead did** ([SXW823](https://github.com/SXW823))

@@ -1,0 +1,1 @@
+function Div(d) if d.classes:includes("refs") then table.insert(d.content,1,pandoc.RawBlock("latex","\\begin{refs}")); table.insert(d.content,pandoc.RawBlock("latex","\\end{refs}")); return d.content end end

@@ -1,0 +1,6 @@
+\usepackage{newunicodechar}\newunicodechar{−}{\ensuremath{-}}
+\usepackage{caption}\captionsetup{font=small,labelfont=bf,labelsep=period}
+\usepackage{microtype}\usepackage{float}\floatplacement{figure}{tbp}
+\usepackage{etoolbox}\AtBeginEnvironment{refs}{\small\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\everypar{\hangindent=1.2em}}
+\newenvironment{refs}{}{}
+\renewcommand{\topfraction}{.85}\renewcommand{\textfraction}{.1}\renewcommand{\floatpagefraction}{.75}

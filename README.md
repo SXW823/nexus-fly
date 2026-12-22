@@ -10,6 +10,8 @@ In two simplified fruit fly circuit models, weight learning is enough to use an 
 
 *Rule S1 removes weak connections and regrows them at random. Bars are 95% intervals (left) and 98.75% intervals (right). The two panels use different measures and cannot be compared in size, only in direction.*
 
+**Paper:** Shixiang Wang (University of Birmingham), *When is synaptic plasticity enough? Learning an artificial sense in two fly circuit models*, preprint, December 2026 ([PDF](paper/paper.pdf), CC BY 4.0). Not peer reviewed.
+
 ## 中文摘要
 
 - **问题：** 只调突触权重，果蝇启发的神经回路模型能否学会使用人工感觉信号？什么时候重连更好？
@@ -115,6 +117,7 @@ The last line downloads the two upstream repositories at pinned commits (about 1
 | `src/study3_mushroom_body/` | Mushroom body model, M0 to M3 (GPL) |
 | `src/*/config.json` | Parameters, seeds and commands for every experiment |
 | `results/` | Summary tables (CSV), reference values (JSON) and figures (PNG, PDF) |
+| `paper/` | The paper: PDF, source text, figures and the scripts that build them |
 | `provenance/` | Hashes and criteria recorded before the experiments, and what was edited since |
 
 Raw simulation output (about 90 MB) is not included. It can be regenerated from the seeds.

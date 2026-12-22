@@ -11,10 +11,12 @@ folder. Full texts are in LICENSES/. Credits and the list of changes are in ATTR
   src/study2_rewiring/         (adapted from the model code of Basnak et al. 2025; their notice is kept in
                                LICENSES/BSD-3-Clause-Basnak2025.txt, and attribution under CC BY 4.0 in ATTRIBUTION.md)
 
-  run.py, scripts/             BSD 3-Clause                               LICENSES/BSD-3-Clause.txt
+  run.py, scripts/,            BSD 3-Clause                               LICENSES/BSD-3-Clause.txt
+  build and figure scripts in paper/
 
   README.md, ATTRIBUTION.md,   Creative Commons Attribution 4.0           LICENSES/CC-BY-4.0.txt
-  docs/, results/, provenance/
+  docs/, results/, provenance/,
+  paper/ (text and figures)
 
 The upstream repositories are not included. `python run.py setup` downloads them into external/, where their own
 licences apply.
