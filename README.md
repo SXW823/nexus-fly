@@ -10,7 +10,7 @@ In two simplified fruit fly circuit models, weight learning is enough to use an 
 
 *Rule S1 removes weak connections and regrows them at random. Bars are 95% intervals (left) and 98.75% intervals (right). The two panels use different measures and cannot be compared in size, only in direction.*
 
-**Paper:** Shixiang Wang (University of Birmingham), *When is synaptic plasticity enough? Learning an artificial sense in two fly circuit models*, preprint, December 2026 ([PDF](paper/paper.pdf), CC BY 4.0). Not peer reviewed.
+**Paper:** Shixiang Wang (University of Birmingham), *When is synaptic plasticity enough? Learning an artificial sense in two fly circuit models*, preprint, Zenodo, December 2026, [doi:10.5281/zenodo.25532235](https://doi.org/10.5281/zenodo.25532235) ([PDF](paper/paper.pdf), CC BY 4.0). Not peer reviewed. Please cite this DOI if you use this work.
 
 ## 中文摘要
 
