@@ -44,7 +44,7 @@ The project lead developed the initial research proposal in discussion with Open
 - **Code:** wrote all code in this repository, including the Python ports of the published models. The upstream code it builds on is credited above.
 - **Runs and analysis:** ran all simulations, did the statistics, the robustness tests and the exploratory checks, and drew the figures.
 - **Writing:** drafted the paper, and wrote the documents, the README and this page.
-- **Review:** prepared this archive and checked code, numbers and sources. This is not an independent check, because the same AI system wrote the work.
+- **Review:** prepared this archive and checked code, numbers and sources. This is not an independent check, because the same AI system wrote the work. Google's Gemini was used to review a draft of the manuscript, and its comments were checked before changes were made.
 
 **What the project lead did** ([SXW823](https://github.com/SXW823))
 
