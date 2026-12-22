@@ -35,7 +35,7 @@ The original authors have not reviewed or endorsed this work.
 
 ## AI assistance
 
-The project lead developed the initial research proposal in discussion with GPT, an AI model by OpenAI. The project was then carried out with extensive use of Claude, an AI system by Anthropic.
+The project lead developed the initial research proposal in discussion with OpenAI's GPT models. The project was then carried out with extensive use of Claude, an AI system by Anthropic.
 
 **What Claude did**
 
