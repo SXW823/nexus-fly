@@ -194,7 +194,7 @@ All code, parameters, seeds, summary tables and records of the preset criteria a
 
 # Use of artificial intelligence {.unnumbered}
 
-This project was carried out with extensive use of Claude, an AI system developed by Anthropic. Claude searched the literature, drafted hypotheses, controls and criteria, wrote the code, ran and analysed the simulations, and drafted this manuscript. The author set the research question and direction, decided whether to continue after the main stages, reviewed specifications and results, and requested changes. One density experiment and the first compass rewiring experiment were run under a general go-ahead and reviewed afterwards. The author takes full responsibility for the content. The checks of code and numbers were made with the same AI system and are not independent.
+The initial research proposal was developed by the author in discussion with GPT, an AI model developed by OpenAI. The project was then carried out with extensive use of Claude, an AI system developed by Anthropic. Claude searched the literature, drafted hypotheses, controls and criteria, wrote the code, ran and analysed the simulations, and drafted this manuscript. The author set the research question and direction, decided whether to continue after the main stages, reviewed specifications and results, and requested changes. One density experiment and the first compass rewiring experiment were run under a general go-ahead and reviewed afterwards. The author takes full responsibility for the content. The checks of code and numbers were also made with Claude and are not independent.
 
 # Acknowledgements {.unnumbered}
 
