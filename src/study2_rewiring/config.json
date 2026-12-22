@@ -1,0 +1,108 @@
+{
+  "study": "Study 2: does local rewiring help a sparse compass input?",
+  "license": "BSD-3-Clause",
+  "upstream": "external/basnak2025 (through src/study1_compass)",
+  "parameters_from": [
+    "main",
+    "D0"
+  ],
+  "parameters": {
+    "eta": 5e-05,
+    "gd": 17.0,
+    "amp": 2.0,
+    "base": 0.45,
+    "sig": 1.0,
+    "turn": 8.0,
+    "width": 0.8
+  },
+  "parameter_meaning": {
+    "eta": "learning rate",
+    "gd": "decay term; the synapse cap is 1/gd",
+    "amp": "cue strength",
+    "base": "baseline ER noise",
+    "sig": "self-motion noise",
+    "turn": "turning speed",
+    "width": "tuning width"
+  },
+  "other_settings": {
+    "rounds": "10 rounds of 32.5 simulated seconds",
+    "removal_threshold": "0.5 x cap (environment variable TH)",
+    "oracle_angle": "wiring_delta.json, chosen on models 10000000-10000011"
+  },
+  "seeds": {
+    "gate_select": "10000000-10000011",
+    "gate_test": "11000000-11000099",
+    "rewiring_main": "13000000-13000099",
+    "rewiring_robustness": "parameter draw 20261223; models from 14000000, +1000 per set",
+    "threshold_check": "15000000-15000039",
+    "rewiring_confirmation": "same parameter draw; models from 16000000, +1000 per set",
+    "strength_matching": "13000000-13000099 (same as rewiring_main)",
+    "compass_remap": "17000000-17000099"
+  },
+  "tasks": {
+    "gate_select": {
+      "what": "Gate: choose the oracle wiring angle on separate models",
+      "commands": [
+        "wiring.py select 12"
+      ]
+    },
+    "gate_test": {
+      "what": "Gate: oracle versus random wiring",
+      "commands": [
+        "wiring.py test 100",
+        "wiring.py best 20"
+      ],
+      "inputs": {
+        "wiring_delta.json": "wiring_delta.json"
+      }
+    },
+    "rewiring_main": {
+      "what": "Rewiring rules, 100 models",
+      "commands": [
+        "rewire.py main 100"
+      ]
+    },
+    "rewiring_robustness": {
+      "what": "First robustness run: 50 parameter sets x 20 models",
+      "commands": [
+        "rewire.py robust 50 20"
+      ]
+    },
+    "rewiring_confirmation": {
+      "what": "Confirmation run that counts: 50 parameter sets x 60 new models",
+      "commands": [
+        "rewire_confirm.py"
+      ]
+    },
+    "threshold_25": {
+      "what": "Removal threshold 25% of the cap",
+      "commands": [
+        "rewire.py th 40"
+      ],
+      "env": {
+        "TH": ".25"
+      }
+    },
+    "threshold_75": {
+      "what": "Removal threshold 75% of the cap",
+      "commands": [
+        "rewire.py th 40"
+      ],
+      "env": {
+        "TH": ".75"
+      }
+    },
+    "strength_matching": {
+      "what": "Stricter strength-matched controls (needs rewiring_main)",
+      "commands": [
+        "review_checks.py match 100"
+      ]
+    },
+    "compass_remap": {
+      "what": "Cost after the compass mapping jumps by 180 or 90 degrees",
+      "commands": [
+        "review_checks.py flip 100"
+      ]
+    }
+  }
+}

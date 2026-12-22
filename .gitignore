@@ -1,0 +1,29 @@
+# Raw simulation output and downloaded upstream repositories
+/outputs
+/external
+*.npz
+*.npy
+*.mat
+*.log
+
+# Python and numba caches
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editors and operating systems
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini

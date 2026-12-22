@@ -1,0 +1,19 @@
+connections_per_EPG,comparison,difference_in_S,ci95_low,ci95_high
+2,S1_prune_weak minus S0_random_turnover,0.20261,0.1767,0.23137
+2,S1_prune_weak minus weights_only,0.19485,0.17168,0.22031
+2,S1_prune_weak minus strength_matched,0.11739,0.09899,0.13767
+2,S1_prune_weak minus S1_reversed,0.19524,0.15872,0.23381
+2,S2_activity_guided minus S1_prune_weak,0.00283,-0.00177,0.0075
+2,oracle minus S1_prune_weak,0.04066,0.02669,0.05172
+4,S1_prune_weak minus S0_random_turnover,0.14993,0.13169,0.17051
+4,S1_prune_weak minus weights_only,0.1466,0.12818,0.16729
+4,S1_prune_weak minus strength_matched,0.06026,0.04707,0.07416
+4,S1_prune_weak minus S1_reversed,0.13286,0.10385,0.16551
+4,S2_activity_guided minus S1_prune_weak,-0.00441,-0.00774,-0.00117
+4,oracle minus S1_prune_weak,0.06567,0.05973,0.07212
+8,S1_prune_weak minus S0_random_turnover,0.06827,0.05947,0.07783
+8,S1_prune_weak minus weights_only,0.06633,0.05759,0.07578
+8,S1_prune_weak minus strength_matched,0.01691,0.01004,0.02384
+8,S1_prune_weak minus S1_reversed,0.04783,0.0346,0.06362
+8,S2_activity_guided minus S1_prune_weak,-0.008,-0.00996,-0.00617
+8,oracle minus S1_prune_weak,0.03348,0.02995,0.03726

@@ -1,0 +1,149 @@
+{
+  "study": "Study 1: can weight plasticity alone learn a virtual compass?",
+  "license": "BSD-3-Clause",
+  "upstream": "external/basnak2025 (override with the environment variable BASNAK_REPO)",
+  "parameters_from": [
+    "main",
+    "D0"
+  ],
+  "parameters": {
+    "eta": 5e-05,
+    "gd": 17.0,
+    "amp": 2.0,
+    "base": 0.45,
+    "sig": 1.0,
+    "turn": 8.0,
+    "width": 0.8
+  },
+  "parameter_meaning": {
+    "eta": "learning rate",
+    "gd": "decay term; the synapse cap is 1/gd",
+    "amp": "cue strength",
+    "base": "baseline ER noise",
+    "sig": "self-motion noise",
+    "turn": "turning speed",
+    "width": "tuning width"
+  },
+  "seeds": {
+    "stage0_original": "1000-1099 (items 1, 3); +5000 and +9000 (items 2, 5)",
+    "stage0_cue_shift": "0-99",
+    "stage1_main": "1000000-1000099",
+    "stage1_random_tuning": "2000000-2000099",
+    "stage1_robustness": "parameter draw 777; models from 3000000, +1000 per set",
+    "forgetting_curve": "4000000-4000099",
+    "balance_main": "5000000-5000099",
+    "balance_robustness": "parameter draw 424242; models from 6000000, +1000 per set",
+    "balance_check": "7000000-7000099",
+    "stage2_main": "8000000-8000099",
+    "stage2_robustness": "parameter draw 20261222; models from 9000000, +1000 per set"
+  },
+  "tasks": {
+    "stage0_original": {
+      "what": "Stage 0: published model, unmodified simulator, 100 models",
+      "commands": [
+        "stage0/run_original.py 100 original_100.npz 4",
+        "stage0/analyse.py"
+      ]
+    },
+    "stage0_cue_shift": {
+      "what": "Stage 0: cue conflict",
+      "commands": [
+        "stage0/run_cue_shift.py 100"
+      ]
+    },
+    "stage0_diagnostics": {
+      "what": "Stage 0: learning on versus frozen weights",
+      "commands": [
+        "stage0/diag_drift.py",
+        "stage0/diag_remap.py",
+        "stage0/check_speed.py"
+      ]
+    },
+    "pilot": {
+      "what": "Stage 1 pilot (groups B, C, I only)",
+      "commands": [
+        "pilot/pilot.py",
+        "pilot/pilot_c.py"
+      ]
+    },
+    "stage1_main": {
+      "what": "Stage 1: nine groups, 100 models",
+      "commands": [
+        "main.py main 100"
+      ]
+    },
+    "stage1_random_tuning": {
+      "what": "Stage 1 with random compass tuning",
+      "commands": [
+        "main.py enc 100"
+      ]
+    },
+    "stage1_robustness": {
+      "what": "Stage 1: 50 parameter sets, compass connected from the start",
+      "commands": [
+        "main.py robust 50 20",
+        "exploratory/robust_an.py",
+        "exploratory/robust_cause.py",
+        "exploratory/ring_alive.py"
+      ]
+    },
+    "stage1_forgetting": {
+      "what": "Exploratory: speed of learning and forgetting",
+      "commands": [
+        "exploratory/forget_curve.py"
+      ]
+    },
+    "balance_check": {
+      "what": "Inhibition balance: baseline check",
+      "commands": [
+        "balance.py check 100"
+      ]
+    },
+    "balance_main": {
+      "what": "Inhibition balance: 100 models",
+      "commands": [
+        "balance.py main 100",
+        "exploratory/verify_equal.py"
+      ]
+    },
+    "balance_robustness": {
+      "what": "Inhibition balance: 50 parameter sets",
+      "commands": [
+        "balance.py robust 50 20",
+        "exploratory/rob_an.py"
+      ]
+    },
+    "connection_timing": {
+      "what": "Exploratory: same parameter sets, compass connected early or late (needs stage1_robustness and balance_robustness)",
+      "commands": [
+        "exploratory/timing_cause.py"
+      ]
+    },
+    "stage2_main": {
+      "what": "Stage 2: 1 to 32 connections per EPG, 100 models",
+      "commands": [
+        "stage2.py main 100"
+      ]
+    },
+    "stage2_best_weights": {
+      "what": "Stage 2: best possible weights by numerical optimisation (needs stage2_main)",
+      "commands": [
+        "stage2.py opt 20"
+      ]
+    },
+    "stage2_robustness": {
+      "what": "Stage 2: 50 parameter sets",
+      "commands": [
+        "stage2.py robust 50 20"
+      ]
+    },
+    "stage2_exploratory": {
+      "what": "Exploratory: why one strong connection fails",
+      "commands": [
+        "exploratory/why_comp1.py",
+        "exploratory/lockin.py",
+        "exploratory/lockin2.py"
+      ]
+    }
+  }
+}

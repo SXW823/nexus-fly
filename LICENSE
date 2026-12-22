@@ -1,0 +1,20 @@
+NEXUS-FLY: licences by folder
+=============================
+
+This repository contains parts under different licences. The licence that applies to a file is the one listed for its
+folder. Full texts are in LICENSES/. Credits and the list of changes are in ATTRIBUTION.md.
+
+  src/study3_mushroom_body/    GNU General Public License v3.0 or later   LICENSES/GPL-3.0-or-later.txt
+                               (parameters and procedures follow GPLv3 code by Abdelrahman, Vasilaki and Lin)
+
+  src/study1_compass/          BSD 3-Clause                               LICENSES/BSD-3-Clause.txt
+  src/study2_rewiring/         (adapted from the model code of Basnak et al. 2025; their notice is kept in
+                               LICENSES/BSD-3-Clause-Basnak2025.txt, and attribution under CC BY 4.0 in ATTRIBUTION.md)
+
+  run.py, scripts/             BSD 3-Clause                               LICENSES/BSD-3-Clause.txt
+
+  README.md, ATTRIBUTION.md,   Creative Commons Attribution 4.0           LICENSES/CC-BY-4.0.txt
+  docs/, results/, provenance/
+
+The upstream repositories are not included. `python run.py setup` downloads them into external/, where their own
+licences apply.

@@ -1,0 +1,9 @@
+connections_per_EPG,matching,respects_synapse_cap,S_control,ci95_low,ci95_high,S1_minus_control,diff_ci95_low,diff_ci95_high
+2,whole_network_fixed,no,0.44306,0.39663,0.48299,0.11739,0.09863,0.13715
+2,per_EPG_fixed,no,0.4782,0.43042,0.5215,0.08225,0.05965,0.10768
+2,per_EPG_updated_each_round,no,0.34568,0.29014,0.39374,0.21476,0.18756,0.24453
+2,per_EPG_within_cap,yes,0.24465,0.18325,0.29901,0.31579,0.28105,0.35339
+4,whole_network_fixed,no,0.67327,0.64516,0.69816,0.06026,0.04681,0.07436
+4,per_EPG_fixed,no,0.67815,0.65019,0.70264,0.05539,0.04242,0.06938
+4,per_EPG_updated_each_round,no,0.64515,0.61454,0.67236,0.08839,0.07386,0.10386
+4,per_EPG_within_cap,yes,0.50809,0.46406,0.54706,0.22544,0.1981,0.25508

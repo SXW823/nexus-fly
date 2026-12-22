@@ -1,0 +1,17 @@
+network,KC_share,comparison,difference,ci97.5_low,ci97.5_high
+compensated,0.03,oracle minus random,0.10797,0.10078,0.11527
+compensated,0.03,share_matched minus random,0.1092,0.10191,0.11658
+compensated,0.03,information_matched minus random,0.06558,0.0583,0.07283
+compensated,0.03,oracle minus share_matched,-0.00122,-0.00844,0.00583
+compensated,0.08,oracle minus random,0.09988,0.09252,0.10688
+compensated,0.08,share_matched minus random,0.10525,0.0999,0.11058
+compensated,0.08,information_matched minus random,0.05312,0.04568,0.06059
+compensated,0.08,oracle minus share_matched,-0.00537,-0.01107,5e-05
+random,0.03,oracle minus random,4e-05,-0.00402,0.00435
+random,0.03,share_matched minus random,0.00299,-0.00026,0.00627
+random,0.03,information_matched minus random,-0.00146,-0.00501,0.00223
+random,0.03,oracle minus share_matched,-0.00295,-0.00718,0.00168
+random,0.08,oracle minus random,0.03525,0.02838,0.04229
+random,0.08,share_matched minus random,0.01447,0.00973,0.01929
+random,0.08,information_matched minus random,0.0241,0.01773,0.0307
+random,0.08,oracle minus share_matched,0.02079,0.01289,0.02886

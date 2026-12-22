@@ -1,0 +1,5 @@
+parameter_sets,compass_connected,silent_models_at_55s,silent_models_at_end_of_pairing,sets_passing_H1_and_H3_of_50
+stage 1 sets,from_start,0.342,0.437,24
+stage 1 sets,after_visual_map,0.018,0.025,48
+balance sets,from_start,0.38,0.46,
+balance sets,after_visual_map,0.032,0.033,

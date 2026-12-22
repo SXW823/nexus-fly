@@ -1,0 +1,14 @@
+phase,simulated_seconds,dark_error_deg,S
+pairing,1,49.79083,0.47851
+pairing,2,43.22685,0.5624
+pairing,4,34.55784,0.67318
+pairing,8,25.06076,0.79455
+pairing,16,16.85759,0.89939
+pairing,32.5,13.45142,0.94292
+silence,0,13.54983,0.94166
+silence,1,14.97487,0.92345
+silence,2,16.37334,0.90558
+silence,4,18.89048,0.87341
+silence,8,28.31652,0.75295
+silence,16,63.52367,0.30301
+silence,32.5,85.46328,0.02263

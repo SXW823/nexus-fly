@@ -1,0 +1,9 @@
+decision_gain_C,network,accuracy,ci95_low,ci95_high
+10,homogeneous,0.71056,0.70376,0.71728
+10,random,0.63864,0.63365,0.64379
+10,compensated_weights,0.73254,0.72118,0.74367
+10,compensated_thresholds,0.72866,0.71739,0.73994
+1,homogeneous,0.57978,0.57751,0.58213
+1,random,0.52929,0.52762,0.53097
+1,compensated_weights,0.64174,0.63667,0.64684
+1,compensated_thresholds,0.64094,0.63608,0.64607

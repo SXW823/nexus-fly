@@ -1,0 +1,140 @@
+{
+ "src/study1_compass/common.py": {
+  "original": "stage1/common.py",
+  "locked_sha256": "a321fe359bab17433ee4b8f156f7f7fff57bf946cf7cedd3902444e269b6049c",
+  "archived_sha256": "e55c7da48210003adfc1c21541c4b8b2da62d575530e76d0371627bcb2b41419",
+  "change": "comments and upstream path"
+ },
+ "src/study1_compass/fast.py": {
+  "original": "stage1/fast.py",
+  "locked_sha256": "c793c1cf797bf66a065434c3403d6379d499d0184e10f99130eeebff92ef8e45",
+  "archived_sha256": "6d6034b6ff21f0a32669283d36b75aa10ba82faf1fda2394a93c096f5bc0370c",
+  "change": "comments"
+ },
+ "src/study1_compass/main.py": {
+  "original": "stage1/main.py",
+  "locked_sha256": "eeb6c942c66bb92735ab741dce3a9dd58e76af6c92d442102498140c0af5d048",
+  "archived_sha256": "a96f2da252edf0579a4b5ad42c4a9044ad86bdc30e1ceb05a3a923fe3ef21bf3",
+  "change": "comments"
+ },
+ "src/study1_compass/balance.py": {
+  "original": "balance/balance.py",
+  "locked_sha256": "c1aa398452d48c8d4e5ff55589528e2f7b296e936722a22cc4951520d7b40f33",
+  "archived_sha256": "08a38382f848bfb351ccdb534a65c9245568454ca812b99cc23e3a02bd0fc876",
+  "change": "comments"
+ },
+ "src/study1_compass/stage2.py": {
+  "original": "stage2/stage2.py",
+  "locked_sha256": "dd60fee10d06f20fff2e51393261a46e13d10bbc1d97a82d4ca6d2a13289f1dd",
+  "archived_sha256": "b7455490008b9e6add0c34e292887452f9dc232a870db26c908d40bd23fd83b1",
+  "change": "comments"
+ },
+ "src/study2_rewiring/wiring.py": {
+  "original": "wiring/wiring.py",
+  "locked_sha256": "dd47ce5bc0e5e273a0ffe3884db7047bc89f944b0a2fe0f6a8947c18528c89d0",
+  "archived_sha256": "383930222cdd1b8535d1fc52281f9ad85b952225b93a4d85e5380ea0918a12c4",
+  "change": "comments"
+ },
+ "src/study2_rewiring/rewire.py": {
+  "original": "rewire/rewire.py",
+  "locked_sha256": "ebf121acace7298f7baa0099020c3707028acfbfa67fc131ef924de88d701a75",
+  "archived_sha256": "9a97a617c5721b6ffe94b9e18533da60c1f4d32efdeca30f109772abfde79d6d",
+  "change": "comments"
+ },
+ "src/study2_rewiring/rewire_confirm.py": {
+  "original": "rewire/rewire_confirm.py",
+  "locked_sha256": "f081dc3610c4c2e4c97733c26daccf19e9d75ffd65817c909a5b85c75a2a8058",
+  "archived_sha256": "cf912d37a196f8f9d429baf54f376e785c01430541bc74424f444b36277a95c7",
+  "change": "comments"
+ },
+ "src/study2_rewiring/review_checks.py": {
+  "original": "rewire/review_checks.py",
+  "locked_sha256": "32dbb1a45a5b07f692c9c91427029961951e5cd0b135d653d2bc23e6450c9386",
+  "archived_sha256": "5dc148f8ae2ab5b09bbf04d9eb161d4323892dfa25ba0ccd6ac41b971f9fdc2f",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/m0.py": {
+  "original": "study3_m0/m0.py",
+  "locked_sha256": "a0202b535f630fbdba552e6d7653f8b03611ccc18007e558a402a926bc67d8dc",
+  "archived_sha256": "315d892fda59d8a2cf9c42efd90701377a1aae14908f1919959ef380aebad554",
+  "change": "comments and upstream path"
+ },
+ "src/study3_mushroom_body/m0_lr.json": {
+  "original": "study3_m0/m0_lr.json",
+  "locked_sha256": "079f6cce2211f6fdefaf7a2c29ae3f12360f4309e04a9cb11aeff9da2f35812e",
+  "archived_sha256": "079f6cce2211f6fdefaf7a2c29ae3f12360f4309e04a9cb11aeff9da2f35812e",
+  "change": "none"
+ },
+ "src/study3_mushroom_body/m1.py": {
+  "original": "study3_m1/m1.py",
+  "locked_sha256": "6dec7d37872d4a6af1b015c2b4f63a290af476367a011e87d6c90c39e2c7e8f1",
+  "archived_sha256": "febf5e304237e3d0687084ae16246b8f74224eb525f25dab51d75aeb9a6c8995",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/analysis_m1/analyse.py": {
+  "original": "study3_m1/analyse.py",
+  "locked_sha256": "14eb4a6b94d6746c3cf9d6884d270e6b534e84ca3712a3f456a20ecbd934d3a5",
+  "archived_sha256": "d752c2bfc850217177d94c1427767590980a1aec0dfde2d7f7037ddb4a641cbd",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/analysis_m1/scan.py": {
+  "original": "study3_m1/scan.py",
+  "locked_sha256": "e220fac6db3b4d127b9bbc7405e576076e3017c8d344594990d50c3b18b1a447",
+  "archived_sha256": "2b039fb8141f41ee72d0aee0bb5020cdb9368a4e03df980004e56382a5c3f08a",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/m2.py": {
+  "original": "study3_m2/m2.py",
+  "locked_sha256": "00768cb482e1f382144af5d0988e600a47b56b91cf55fe46740ed58d760a93ed",
+  "archived_sha256": "65d5f9aafdcfc3a81596550291eeccdfcf330457893bcb760a8a79c8fa6b2bdf",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/fastrob.py": {
+  "original": "study3_m2/fastrob.py",
+  "locked_sha256": "fb3d642582d3e3a5747f4cf5af26306b48429330d7c0dd0d95db006dd74bf321",
+  "archived_sha256": "aa0d03fdb4ff782886b0dd73c63f9e667fbfa4c4ad38e1eed26e024dc40bb791",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/analysis_m2/analyse.py": {
+  "original": "study3_m2/analyse.py",
+  "locked_sha256": "bc28b84d6842ec5e3a990cf7857271dcca7112029df98f1dce39464d636d9061",
+  "archived_sha256": "bc28b84d6842ec5e3a990cf7857271dcca7112029df98f1dce39464d636d9061",
+  "change": "none"
+ },
+ "src/study3_mushroom_body/analysis_m2/peaks.json": {
+  "original": "study3_m2/peaks.json",
+  "locked_sha256": "97d350e7ade88890ead1ddd39d728c4a0164a688b2ad3128e89d8b0d945cf915",
+  "archived_sha256": "97d350e7ade88890ead1ddd39d728c4a0164a688b2ad3128e89d8b0d945cf915",
+  "change": "none"
+ },
+ "src/study3_mushroom_body/m3.py": {
+  "original": "study3_m3/m3.py",
+  "locked_sha256": "204dbb3a6ce365f5f270c06ab0a77075422db2ba140deddc60848c0002383784",
+  "archived_sha256": "103623faebaf7ad52df12b5ea99ea72181107c681c4e412bbac3b1ba7575e7a6",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/analysis_m3/analyse.py": {
+  "original": "study3_m3/analyse.py",
+  "locked_sha256": "615c0443baaa0a975845d0acef07f6204cf441c75593111c946d144372246da9",
+  "archived_sha256": "615c0443baaa0a975845d0acef07f6204cf441c75593111c946d144372246da9",
+  "change": "none"
+ },
+ "src/study3_mushroom_body/analysis_m3/check.py": {
+  "original": "study3_m3/check.py",
+  "locked_sha256": "dfc3a41e1b0f2f07dba804ce979f36c8f91403587d572c1292bd7362c9fe8716",
+  "archived_sha256": "f1be5c2cd73055abaddc606a151ea37919d73c86776801833595c724daea37e5",
+  "change": "comments"
+ },
+ "src/study3_mushroom_body/analysis_m3/PLAN.md": {
+  "original": "study3_m3/PLAN.md",
+  "locked_sha256": "5496220362d3fce191ea3cf61ddc1147589df755e5a9edaebad1d084627f2c70",
+  "archived_sha256": "3a57c4a4bc7dc1ccfae6ee9d8c4989ac5435f8df82def6a82c87975224eaab83",
+  "change": "one line of text"
+ },
+ "src/study3_mushroom_body/analysis_m3/peaks.json": {
+  "original": "study3_m3/peaks.json",
+  "locked_sha256": "af571083e2711077941f4798a5d740fa988d16e4eabfc10803cec63f3608b4b4",
+  "archived_sha256": "af571083e2711077941f4798a5d740fa988d16e4eabfc10803cec63f3608b4b4",
+  "change": "none"
+ }
+}

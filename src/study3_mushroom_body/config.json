@@ -1,0 +1,185 @@
+{
+  "study": "Study 3: can the mushroom body model learn an artificial magnetic-intensity signal, and does rewiring help?",
+  "license": "GPL-3.0-or-later",
+  "upstream": "external/abdelrahman2021 (override with the environment variable COMPVAR_REPO)",
+  "parameters_from": [
+    "m1",
+    "P0"
+  ],
+  "parameters": {
+    "kcsd": 1.0,
+    "A0": 0.51,
+    "claw": 6.0,
+    "clawsd": 1.7,
+    "wsd": 0.3527,
+    "noise": 1.0,
+    "peak": 121.24037901384786,
+    "width": 0.15,
+    "cl1": 0.1,
+    "lr": 1.0,
+    "C": 10.0
+  },
+  "parameter_meaning": {
+    "kcsd": "spread of KC thresholds (scale)",
+    "A0": "target mean activity per KC",
+    "claw": "mean inputs per KC",
+    "clawsd": "SD of inputs per KC",
+    "wsd": "SD of log input weight",
+    "noise": "input noise (scale)",
+    "peak": "peak firing rate of artificial channels, Hz",
+    "width": "tuning width",
+    "cl1": "share of active KCs",
+    "lr": "learning rate (scale)",
+    "C": "decision gain"
+  },
+  "frozen_choices": {
+    "m0_lr.json": "log10 learning rate per network, chosen on models 10000-10009",
+    "analysis_m2/peaks.json": "training peak per wiring, chosen on models 32000-32039",
+    "analysis_m3/peaks.json": "training peak per group, chosen on models 33000-33039"
+  },
+  "seeds": {
+    "m0_pilot": "10000-10009",
+    "m0_main": "20000-20049",
+    "m1_scan": "30000-30015",
+    "m1_main": "40000-40099",
+    "m1_robustness": "models from 1000000, +1000 per set",
+    "m2_select": "32000-32039",
+    "m2_main": "50000-50099",
+    "m2_robustness": "models from 2000000, +1000 per set",
+    "m3_select": "33000-33039",
+    "m3_main": "60000-60099",
+    "m3_turnover_rate": "70000-70039",
+    "m3_30_days": "71000-71019",
+    "m3_output_weights": "72000-72019",
+    "m3_robustness": "models from 3000000, +1000 per set",
+    "parameter_sets": "777 + set number, the same 50 sets in M1, M2 and M3"
+  },
+  "tasks": {
+    "m0_pilot": {
+      "what": "M0: choose the learning rate of each network, 10 models",
+      "commands": [
+        "m0.py pilot"
+      ],
+      "folder": "m0"
+    },
+    "m0_main": {
+      "what": "M0: reproduce the published benchmark, 50 models",
+      "commands": [
+        "m0.py main",
+        "analysis_m0/ref_fly.py"
+      ],
+      "folder": "m0",
+      "inputs": {
+        "m0_lr.json": "m0_lr.json"
+      }
+    },
+    "m1_scan": {
+      "what": "M1: training-amount scan used to choose the peak",
+      "commands": [
+        "analysis_m1/scan.py"
+      ],
+      "folder": "m1"
+    },
+    "m1_main": {
+      "what": "M1: weights only, 1% to 30% of KCs, 100 models",
+      "commands": [
+        "m1.py main 0 100",
+        "analysis_m1/analyse.py m1_main.npz"
+      ],
+      "folder": "m1"
+    },
+    "m1_robustness": {
+      "what": "M1: 50 parameter sets x 60 models",
+      "commands": [
+        "m1.py robust 0 50",
+        "analysis_m1/analyse.py robust"
+      ],
+      "folder": "m1"
+    },
+    "m2_select": {
+      "what": "M2: models used to choose training peaks",
+      "commands": [
+        "m2.py select 0 40",
+        "m2.py peaks"
+      ],
+      "folder": "m2",
+      "inputs": {
+        "peaks.json": "analysis_m2/peaks.json"
+      }
+    },
+    "m2_main": {
+      "what": "M2: oracle versus random wiring, 100 models",
+      "commands": [
+        "m2.py main 0 100",
+        "analysis_m2/analyse.py main"
+      ],
+      "folder": "m2",
+      "inputs": {
+        "peaks.json": "analysis_m2/peaks.json"
+      }
+    },
+    "m2_robustness": {
+      "what": "M2: 50 parameter sets x 60 models",
+      "commands": [
+        "fastrob.py 0 50",
+        "analysis_m2/analyse.py robust",
+        "analysis_m2/posthoc.py"
+      ],
+      "folder": "m2"
+    },
+    "m3_invariants": {
+      "what": "M3: invariants of the rewiring rules (seconds)",
+      "commands": [
+        "analysis_m3/check.py"
+      ],
+      "folder": "m3"
+    },
+    "m3_select": {
+      "what": "M3: models used to choose training peaks",
+      "commands": [
+        "m3.py select 0 40",
+        "m3.py peaks"
+      ],
+      "folder": "m3",
+      "inputs": {
+        "peaks.json": "analysis_m3/peaks.json"
+      }
+    },
+    "m3_main": {
+      "what": "M3: rewiring rules, 100 models",
+      "commands": [
+        "m3.py main 0 100",
+        "analysis_m3/analyse.py main",
+        "analysis_m3/match_chk.py"
+      ],
+      "folder": "m3",
+      "inputs": {
+        "peaks.json": "analysis_m3/peaks.json"
+      }
+    },
+    "m3_turnover_rate": {
+      "what": "M3: 5%, 10% and 40% nightly turnover",
+      "commands": [
+        "m3.py sens 0 40",
+        "analysis_m3/analyse.py sens"
+      ],
+      "folder": "m3"
+    },
+    "m3_robustness": {
+      "what": "M3: 50 parameter sets x 60 models",
+      "commands": [
+        "m3.py robust 0 50",
+        "analysis_m3/analyse.py robust"
+      ],
+      "folder": "m3"
+    },
+    "m3_posthoc": {
+      "what": "M3 post hoc: 30 days of turnover; output weights after rewiring",
+      "commands": [
+        "analysis_m3/posthoc_days.py",
+        "analysis_m3/posthoc_asym.py"
+      ],
+      "folder": "m3"
+    }
+  }
+}

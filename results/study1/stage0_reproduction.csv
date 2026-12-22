@@ -1,0 +1,17 @@
+condition,quantity,mean,ci95_low,ci95_high
+cue_strength_0,heading_error_deg,68.19445,66.29901,70.05155
+cue_strength_0,bump_height,0.76783,0.76704,0.76859
+cue_strength_0,bump_width_deg,122.25617,122.19376,122.3195
+cue_strength_0.5,heading_error_deg,61.9926,59.45589,64.52891
+cue_strength_0.5,bump_height,0.7036,0.70272,0.70449
+cue_strength_0.5,bump_width_deg,120.1693,120.09203,120.24582
+cue_strength_1,heading_error_deg,32.72107,30.68207,34.97684
+cue_strength_1,bump_height,0.72116,0.71935,0.72294
+cue_strength_1,bump_width_deg,112.58526,112.43936,112.73337
+cue_strength_2,heading_error_deg,18.57286,17.76853,19.4387
+cue_strength_2,bump_height,0.8849,0.88365,0.88617
+cue_strength_2,bump_width_deg,98.80204,98.65947,98.94758
+item2_offset_change_cue1,deg,11.91246,10.2377,13.67053
+item2_offset_change_cue2,deg,43.40315,37.26513,49.93008
+item5_familiarity_cue1_minus_cue2,deg,41.03979,33.13238,49.38218
+item4_preference_slope_vs_strength,per unit strength,1.60157,1.55596,1.64597
